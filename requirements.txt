@@ -1,6 +1,6 @@
-fastapi
-uvicorn[standard]
+streamlit>=1.41
 pandas
 numpy
 scikit-learn
 joblib
+xgboost
